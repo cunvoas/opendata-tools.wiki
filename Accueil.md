@@ -54,7 +54,7 @@ Sources de référence : INSEE (grille 200 m, IRIS, Filosofil 2015/2017/2019/202
 | [geoservice-bati](https://github.com/cunvoas/opendata-tools/blob/main/geoservice-bati/README.md) | App LAN — hauteurs de bâtiments BDNB + OpenStreetMap (schéma `bati`) | Java 21, Spring Boot, Flyway | `http://localhost:8981` |
 | [geoservice-lidar](https://github.com/cunvoas/opendata-tools/blob/main/geoservice-lidar/README.md) | App LAN — LiDAR HD MNH IGN par parc (schéma `lidar`) | Java 21, Spring Boot, Flyway | `http://localhost:8982` |
 | [dbf2csv](https://github.com/cunvoas/opendata-tools/blob/main/dbf2csv/README.md) | Convertisseur DBF → CSV pour données OpenData | Java | — |
-| [docker](https://github.com/cunvoas/opendata-tools/tree/main/docker) | Images et déploiement (dev clé en main, images Java, reverse proxy, principale, CrowdSec) | Docker, PostgreSQL/PostGIS partagé | `localhost:5432` (base `postgis`) |
+| [docker](https://github.com/cunvoas/opendata-tools/tree/main/docker) | Images et déploiement (dev clé en main, images Java, reverse proxy, CrowdSec) | Docker, PostgreSQL/PostGIS partagé | `localhost:5432` (base `postgis`) |
 | [opendata-tool-spare-data](https://github.com/cunvoas/opendata-tool-spare-data/) | Sauvegarde des données sources brutes (pérennité) | — | — |
 
 Le dépôt GitHub Pages [autmel/geoservice-data](https://github.com/autmel/geoservice-data) héberge les données publiées consommées par le front (`VITE_STATIC_ON_GIT`).
